@@ -1,0 +1,18 @@
+========================================
+PRODUCTIFY — WEEK 1: OBJECT DISCOVERY
+========================================
+
+1. About Me
+-----------
+- Name: Jaynil Baman
+- GitHub: bamanjaynil
+- College: MNNIT Allahabad (CSE, 2nd Year)
+- Background: I enjoy software engineering, UI systems, and minimalist product design, especially clean typography and tactile everyday hardware.
+- Design Interests: Minimalism, functional industrial design, and high-contrast interfaces (inspired by Teenage Engineering and Dieter Rams).
+
+2. My Chosen Everyday Object
+----------------------------
+- The What (Your Object): A modular magnetic desk lamp.
+- The Why (Its Purpose): Provides glare-free, adjustable task lighting for late-night coding and study sessions without cluttering small hostel desks.
+- The Who (Its Audience): College students, developers, and designers working in compact dorm or apartment workspaces.
+- The Wow (Its USP): Snap-on magnetic diffuser rings and an ambient warm-to-cool rotary dial built into the weighted base, with zero app or Wi-Fi dependency.
